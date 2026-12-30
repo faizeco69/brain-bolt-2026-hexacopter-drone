@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAD & Engineering Analysis Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    
+<body oncontextmenu="return false;">
+<div class="container">
+    <header>
+        <h1>CAD &amp; <span>Simulation</span> Portfolio</h1>
+        <p>Mechanical Design, Assemblies &amp; Finite Element Analysis (FEA)</p>
+    </header>
+
+ 
+    <article class="project-card">
+        <div class="project-header">
+            <h2>Wheel Linkage Mechanism &amp; Stress Analysis</h2>
+            <div class="tags">
+                <span class="tag">SOLIDWORKS CAD</span>
+                <span class="tag">Static Simulation</span>
+                <span class="tag">Motion Study</span>
+            </div>
+        </div>
+
+        <p class="description">
+            Multi-part mechanical linkage modeled in SOLIDWORKS using MMGS standards. Evaluated structural integrity, contact stresses, and total displacement under peak operating load conditions.
+        </p>
+
+        <div class="specs-grid">
+            <div class="spec-item">
+                <span>Material</span>
+                <strong>AISI 1020 Steel</strong>
+            </div>
+            <div class="spec-item">
+                <span>Min Factor of Safety</span>
+                <strong>4.2</strong>
+            </div>
+            <div class="spec-item">
+                <span>Max Von Mises Stress</span>
+                <strong>84.5 MPa</strong>
+            </div>
+            <div class="spec-item">
+                <span>Assembly Mass</span>
+                <strong>3,054.40 g</strong>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <figure>
+                <img src="images/cad-isometric.png" alt="Isometric CAD Assembly">
+                <figcaption><span>FIG 01.</span> Isometric CAD Assembly</figcaption>
+            </figure>
+            <figure>
+                <img src="images/fea-mesh.png" alt="Curvature-Based Mesh">
+                <figcaption><span>FIG 02.</span> Curvature-Based Solid Mesh</figcaption>
+            </figure>
+            <figure>
+                <img src="images/fea-stress.png" alt="Von Mises Stress Plot">
+                <figcaption><span>FIG 03.</span> Von Mises Stress Distribution</figcaption>
+            </figure>
+        </div>
+    </article>
+
+   
+    <article class="project-card">
+        <div class="project-header">
+            <h2>Articulated Robotic Gripper Assembly</h2>
+            <div class="tags">
+                <span class="tag">SOLIDWORKS Assembly</span>
+                <span class="tag">Mass Properties</span>
+                <span class="tag">FEA</span>
+            </div>
+        </div>
+
+        <p class="description">
+            Parametric gripper assembly built with mate-driven kinematics and center-of-mass optimization. Analyzed jaw deflection and pin shear under maximum clamping force.
+        </p>
+
+        <div class="specs-grid">
+            <div class="spec-item">
+                <span>Material</span>
+                <strong>Aluminum 1060 Alloy</strong>
+            </div>
+            <div class="spec-item">
+                <span>Max Deflection</span>
+                <strong>0.08 mm</strong>
+            </div>
+            <div class="spec-item">
+                <span>Design Validation</span>
+                <strong>Passed (FOS &gt; 3.5)</strong>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <figure>
+                <img src="images/gripper-cad.png" alt="Gripper Exploded View">
+                <figcaption><span>FIG 01.</span> Exploded Assembly View</figcaption>
+            </figure>
+            <figure>
+                <img src="images/gripper-displacement.png" alt="Displacement Contour">
+                <figcaption><span>FIG 02.</span> Resultant Displacement (URES)</figcaption>
+            </figure>
+        </div>
+    </article>
+</div>
+
+</body>
+</html>
